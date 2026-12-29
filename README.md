@@ -1,6 +1,6 @@
 # 小龙咪
 
-Windows 动态鼠标伙伴，带来猫体与龙体、动作预览和七款指针。
+王者荣耀敖隐 Windows 动态鼠标伙伴，带来猫体与龙体、动作预览和七款指针。参考了 Cat Cursor。
 
 [下载 Windows 版](https://github.com/Yosemite-ZSS/xiaolongmi/releases/latest)
 
