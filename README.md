@@ -2,6 +2,8 @@
 
 王者荣耀敖隐 Windows 动态鼠标伙伴，带来猫体与龙体、动作预览和七款指针。参考了 Cat Cursor。
 
+**系统要求：** 推荐 Windows 10 或 Windows 11。已在 Windows 11 23H2 环境中进行功能测试；Windows 10 和更早版本尚未单独验证。需要兼容的 .NET Framework 4.x 运行环境。
+
 [下载 Windows 版](https://github.com/Yosemite-ZSS/xiaolongmi/releases/latest)
 
 ![小龙咪动作与七款指针](封面.png)
